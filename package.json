@@ -2,12 +2,15 @@
   "name": "secretsantapicker",
   "version": "0.0.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
     "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs --fix --ignore-path .gitignore",
-    "format": "prettier --write src/"
+    "format": "prettier --write src/",
+    "draw": "node scripts/draw.mjs",
+    "test": "node scripts/check-pairing.mjs"
   },
   "dependencies": {
     "vue": "^3.3.4",
